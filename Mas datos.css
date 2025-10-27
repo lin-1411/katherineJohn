@@ -1,0 +1,79 @@
+nav{
+    max-width: 900px;
+    margin: auto;
+    background-color: rgb(243, 255, 254);
+    font-size: 20px;
+    margin-top: 50px;
+}
+.menu-horizontal{
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+}
+.menu-horizontal > li > a{
+    display: block;
+    padding: 15px 20px;
+    color: rgb(27, 27, 27);
+    text-decoration: none;
+}
+.menu-horizontal > li:hover{
+    background-color: rgb(91, 119, 119);
+}
+.menu-vertical{
+    position: absolute;
+    display: none;
+    list-style: none;
+    width: 200px;
+    background-color: rgba(red, green, blue, alpha);
+}
+.menu-horizontal li:hover .menu-vertical{
+    display: block;
+}
+.menu-vertical li:hover{
+    background-color: rgba(86, 99, 98);
+}
+.menu-vertical li a{
+    display: block;
+    color: rgb(0, 0, 0);
+    padding: 15px 15px 15px 20px;
+    text-decoration: none;
+}
+body {
+    font-family:monospace;
+    margin: 0;
+    padding: 40px;
+    background-color: rgb(183, 218, 215, 0.582);
+    color: #333;
+}
+
+
+h1 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+
+.aquino {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+.columna {
+    background-color:  rgb(183, 218, 215, 0.582);
+    padding: 40px;
+    width: 40%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.columna h1 {
+    color: #131a13;
+    border-bottom: 2px solid #84a0a03a;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+.columna p {
+    font-size: 150%;
+    text-align: justify;
+    line-height: 1.5;
+}

@@ -1,0 +1,59 @@
+nav{
+    max-width: 900px;
+    margin: auto;
+    background-color: rgb(243, 255, 254);
+    font-size: 20px;
+    margin-top: 50px;
+}
+.menu-horizontal{
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+}
+.menu-horizontal > li > a{
+    display: block;
+    padding: 15px 20px;
+    color: rgb(27, 27, 27);
+    text-decoration: none;
+}
+.menu-horizontal > li:hover{
+    background-color: rgb(91, 119, 119);
+}
+.menu-vertical{
+    position: absolute;
+    display: none;
+    list-style: none;
+    width: 200px;
+    background-color: rgba(red, green, blue, alpha);
+}
+.menu-horizontal li:hover .menu-vertical{
+    display: block;
+}
+.menu-vertical li:hover{
+    background-color: rgb(86, 99, 98);
+}
+.menu-vertical li a{
+    display: block;
+    color: rgb(0, 0, 0);
+    padding: 15px 15px 15px 20px;
+    text-decoration: none;
+}
+body{
+    background-color: rgb(183, 218, 215, 0.582);
+    font-family: monospace;
+    text-align: center;
+    color: rgb(61, 64, 66);
+}
+h1 {
+    color: rgb(61, 64, 66);
+    font-size: 50px;
+}
+img{
+    border-radius: 50%;
+}
+h2{
+   text-align: center;
+   font-size: 250%;
+}
+
+
